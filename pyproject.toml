@@ -61,7 +61,7 @@ dev = [
     "pytest>=7.0.0",
     "pytest-asyncio>=0.21.0",
     "ruff==0.15.0",
-    "mypy>=1.8.0",
+    "mypy>=1.20.2",
     "types-requests>=2.31.0",
     # Code health (CI)
     "radon>=6.0.0",
