@@ -52,7 +52,7 @@ docs = [
     "mkdocs-material>=9.5.0",
     "mkdocs-minify-plugin>=0.7.0",
     "mike>=2.0.0",
-    "pymdown-extensions>=10.0",
+    "pymdown-extensions>=10.21.2",
     "pygments>=2.16.0",
 ]
 
